@@ -1,0 +1,27 @@
+# --- Virtual Environment (Virtual muhit) ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Python kesh fayllari ---
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Maxfiy sozlamalar (Environment variables) ---
+.env
+#.env.example  <-- Buni gitga push qilish kerak, shuning uchun izohda turibdi
+
+# --- Linter va Formatlash asboblari ---
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# --- Docker va Ma'lumotlar bazasi (agar lokal SQLite ishlatsangiz) ---
+*.db
+*.sqlite3
+
+# --- OS darajasidagi keraksiz fayllar ---
+.DS_Store
+Thumbs.db
